@@ -1,16 +1,15 @@
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
-.env
+*.egg-info/
+.eggs/
+build/
+dist/
 .venv/
 venv/
-*.egg-info/
-dist/
-build/
-.DS_Store
-*.log
 .pytest_cache/
-.mypy_cache/
 .ruff_cache/
-# ci-trigger
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
